@@ -1,0 +1,67 @@
+/* General Body Styles */
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+
+/* Navigation Menu Styles */
+
+.navMenu {
+
+   
+    list-style-type: none;
+    padding: 0;
+ background-color: #333;
+}
+
+
+/* Navigation List Item */
+
+.navMenu li {
+
+   
+    display: inline-block;
+
+    
+    padding: 10px 15px;
+
+    margin: 5px;
+}
+
+
+/* Link Styles */
+
+a:link {
+    color: blue;
+    text-decoration: none;
+}
+
+
+
+a:visited {
+    color: purple;
+}
+
+
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+
+a:active {
+    color: green;
+}
+
+
+/* List Styling Example */
+
+ul {
+
+    list-style-type: square;
+
+    list-style-position: inside;
+}

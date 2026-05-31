@@ -1,0 +1,49 @@
+
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+
+    padding: 20px;
+}
+
+.navMenu {
+
+    display: flex;
+
+    gap: 20px;
+
+    list-style-type: none;
+
+    padding: 0;
+}
+
+
+.eventCard {
+
+    margin-top: 20px;
+
+    border: 1px solid gray;
+
+    padding: 20px;
+}
+
+@media screen and (max-width: 768px) {
+
+    .navMenu {
+
+        flex-direction: column;
+    }
+
+    img {
+
+        width: 100%;
+    }
+
+    h1 {
+
+        font-size: 24px;
+    }
+}

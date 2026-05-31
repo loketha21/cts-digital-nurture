@@ -1,0 +1,68 @@
+/* =========================
+   Body Styling
+========================= */
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+
+/* =========================
+   Event Card Styling
+========================= */
+
+.eventCard {
+
+    border: 2px solid gray;
+
+    padding: 20px;
+
+    margin: 20px;
+
+    background-color: #f5f5f5;
+
+    border-radius: 8px;
+}
+
+
+/* =========================
+   Input Field Outline
+========================= */
+
+input:focus {
+
+    outline: 3px solid blue;
+}
+
+
+/* =========================
+   Visibility Hidden Example
+========================= */
+
+.hiddenBox {
+
+    visibility: hidden;
+
+    background-color: lightcoral;
+
+    padding: 10px;
+
+    margin-top: 20px;
+}
+
+
+/* =========================
+   Display None Example
+========================= */
+
+.noneBox {
+
+    display: none;
+
+    background-color: lightgreen;
+
+    padding: 10px;
+
+    margin-top: 20px;
+}

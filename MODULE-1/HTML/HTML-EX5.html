@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        form {
+            width: 400px;
+            padding: 20px;
+            border: 2px solid gray;
+            background-color: #f2f2f2;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            margin-top: 10px;
+            margin-bottom: 15px;
+            padding: 8px;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+
+    <script>
+        function showMessage() {
+            document.getElementById("result").value =
+            "Registration Successful!";
+        }
+    </script>
+</head>
+
+<body>
+
+<h2>Event Registration</h2>
+
+<form onsubmit="showMessage(); return false;">
+
+    Name:
+    <input type="text"
+           placeholder="Enter your name"
+           required
+           autofocus>
+
+    Email:
+    <input type="email"
+           placeholder="Enter email"
+           required>
+
+    Date:
+    <input type="date" required>
+
+    Event Type:
+    <select required>
+        <option value="">Select Event</option>
+        <option>Music</option>
+        <option>Sports</option>
+        <option>Workshop</option>
+    </select>
+
+    Message:
+    <textarea placeholder="Enter message"></textarea>
+
+    <button type="submit">Register</button>
+
+    <br><br>
+
+    <output id="result"></output>
+
+</form>
+
+</body>
+</html>

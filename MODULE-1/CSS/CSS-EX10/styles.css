@@ -1,0 +1,138 @@
+/* =========================
+   General Styling
+========================= */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+
+    padding: 0;
+
+    background-color: #f5f5f5;
+}
+
+
+/* =========================
+   Header Styling
+========================= */
+
+header {
+
+    background-color: navy;
+
+    color: white;
+
+    padding: 2vh;
+}
+
+
+/* =========================
+   Navigation Menu
+========================= */
+
+.navMenu {
+
+    list-style-type: none;
+
+    display: flex;
+
+    gap: 20px;
+
+    padding: 0;
+}
+
+
+.navMenu li a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 1.2vw;
+}
+
+
+/* =========================
+   Flexbox Layout
+========================= */
+
+.container {
+
+    display: flex;
+
+    gap: 20px;
+
+    padding: 3%;
+}
+
+
+/* =========================
+   Event Card Styling
+========================= */
+
+.eventCard {
+
+    background-color: white;
+
+    padding: 20px;
+
+    border-radius: 8px;
+
+    flex: 1;
+}
+
+
+.eventCard img {
+
+    width: 100%;
+
+    height: auto;
+
+    border-radius: 5px;
+}
+
+
+/* =========================
+   Responsive Media Query
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    /* Stack nav vertically */
+    .navMenu {
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+
+    /* Reduce heading size */
+    h1 {
+
+        font-size: 6vw;
+    }
+
+
+    /* Reduce link font size */
+    .navMenu li a {
+
+        font-size: 4vw;
+    }
+
+
+    /* Stack cards vertically */
+    .container {
+
+        flex-direction: column;
+    }
+
+
+    /* Reduce image size */
+    .eventCard img {
+
+        width: 80%;
+    }
+}

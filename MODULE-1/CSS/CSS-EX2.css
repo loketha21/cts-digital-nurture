@@ -1,0 +1,56 @@
+/* =========================
+   General Body Styles
+========================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    margin: 0;
+    padding: 20px;
+}
+
+
+/* =========================
+   Main Header Styles
+========================= */
+
+h1 {
+    color: red;
+    font-size: 40px;
+}
+
+
+/* =========================
+   Sub Heading Styles
+========================= */
+
+h2 {
+    color: darkblue;
+    text-align: center;
+}
+
+
+/* =========================
+   Event Card Styles
+========================= */
+
+.eventCard {
+    background-color: white;
+    border: 1px solid gray;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+
+/* =========================
+   Style for Main CTA Button
+========================= */
+
+.cta-button {
+    background-color: #007BFF;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}

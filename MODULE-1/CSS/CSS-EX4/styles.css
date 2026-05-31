@@ -1,0 +1,71 @@
+/* =========================
+   Body Background Styling
+========================= */
+
+body {
+
+    
+    background-color: #dfefff;
+
+    
+    background-image: url('city.jpg');
+
+    
+    background-repeat: no-repeat;
+
+   
+    background-size: cover;
+
+    
+    background-position: center;
+
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+
+/* =========================
+   Main Heading Styles
+========================= */
+
+h1 {
+
+    /* HEX color */
+    color: #ff0000;
+
+    text-align: center;
+}
+
+
+/* =========================
+   Section Header Gradient
+========================= */
+
+h2 {
+
+    /* Linear Gradient */
+    background: linear-gradient(to right, navy, lightblue);
+
+    color: white;
+
+    padding: 10px;
+
+    border-radius: 5px;
+}
+
+
+/* =========================
+   Paragraph Styling
+========================= */
+
+p {
+
+    /* RGBA color */
+    background-color: rgba(255, 255, 255, 0.7);
+
+    padding: 15px;
+
+    color: #333333;
+
+    border-radius: 5px;
+}

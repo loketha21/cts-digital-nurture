@@ -1,0 +1,74 @@
+/* =========================
+   Body Styling
+========================= */
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+
+/* =========================
+   Table Styling
+========================= */
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 20px;
+}
+
+
+/* =========================
+   Table Header Styling
+========================= */
+
+th {
+
+    border: 1px solid black;
+
+    padding: 12px;
+
+    background-color: #007BFF;
+
+    color: white;
+
+    text-align: center;
+}
+
+
+/* =========================
+   Table Data Styling
+========================= */
+
+td {
+
+    border: 1px solid gray;
+
+    padding: 10px;
+
+    text-align: center;
+}
+
+
+/* =========================
+   Zebra Striping
+========================= */
+
+tr:nth-child(even) {
+
+    background-color: #f2f2f2;
+}
+
+
+/* =========================
+   Hover Effect
+========================= */
+
+tr:hover {
+
+    background-color: #d6eaff;
+}

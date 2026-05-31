@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script>
+
+function findLocation() {
+
+    if(navigator.geolocation) {
+
+        navigator.geolocation.getCurrentPosition(
+            showPosition,
+            showError,
+            {
+                enableHighAccuracy: true,
+                timeout: 5000
+            }
+        );
+
+    } else {
+        alert("Geolocation not supported");
+    }
+}
+
+function showPosition(position) {
+
+    document.getElementById("location").innerHTML =
+    "Latitude: " + position.coords.latitude +
+    "<br>Longitude: " + position.coords.longitude;
+}
+
+function showError(error) {
+
+    switch(error.code) {
+
+        case error.PERMISSION_DENIED:
+            alert("Permission denied");
+            break;
+
+        case error.TIMEOUT:
+            alert("Request timed out");
+            break;
+
+        default:
+            alert("Location unavailable");
+    }
+}
+
+</script>
+
+</head>
+
+<body>
+
+<button onclick="findLocation()">
+    Find Nearby Events
+</button>
+
+<p id="location"></p>
+
+</body>
+</html>

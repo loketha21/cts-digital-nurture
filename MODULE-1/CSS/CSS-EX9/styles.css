@@ -1,0 +1,52 @@
+/* Body Styling */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    padding: 20px;
+
+    background-color: #f5f5f5;
+}
+
+
+
+/* Heading Styling */
+
+
+h1 {
+
+    text-align: center;
+
+    color: darkblue;
+}
+
+
+/* Multi-Column News Article */
+
+.newsArticle {
+
+    background-color: white;
+
+    padding: 20px;
+
+    border: 1px solid gray;
+
+    border-radius: 8px;
+
+    text-align: justify;
+
+    line-height: 1.8;
+
+
+    /* Create 2 columns */
+    column-count: 2;
+
+
+    /* Space between columns */
+    column-gap: 30px;
+
+
+    /* Line between columns */
+    column-rule: 1px solid gray;
+}
